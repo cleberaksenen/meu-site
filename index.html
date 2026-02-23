@@ -1,10 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
 
+<!DOCTYPE html>
+<html lang="pt-br">
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
   <title>Cleber Aksenen</title>
 
   <!-- Favicons -->
@@ -12,7 +11,7 @@
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
   <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
@@ -25,45 +24,78 @@
   <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
 
-  <!-- =======================================================
-  * Template Name: iPortfolio - v3.8.1
-  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Style overrides to modernize look -->
+  <style>
+    :root{
+      --brand:#0ea5e9; /* cyan-500 */
+      --brand-dark:#075985; /* cyan-800 */
+      --ink:#0f172a; /* slate-900 */
+      --muted:#475569; /* slate-600 */
+      --bg:#0b1220; /* dark background for hero */
+    }
+    body{font-family: Inter, Poppins, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color:#0f172a}
+
+    /* Hero */
+    #hero{
+      background: radial-gradient(1000px 500px at 20% 10%, rgba(14,165,233,.15), transparent),
+                  linear-gradient(180deg, #0b1220 0%, #0b1220 60%, #0e1726 100%);
+      color:#e2e8f0;
+    }
+    #hero h1{font-weight:700; letter-spacing:.3px}
+    #hero .typed{color:#67e8f9}
+
+    /* Section titles */
+    .section-title h2{font-weight:700; letter-spacing:.4px}
+    .section-title p{color:var(--muted)}
+
+    /* About */
+    #about .content h3{font-weight:600}
+    #about .content h4, #about .content h5{color:var(--muted); line-height:1.6}
+    .badge-grid img{height:38px; margin:6px; filter: saturate(.95);}
+
+    /* Resume timeline */
+    .resume .resume-title{color:var(--brand-dark)}
+    .resume .resume-item{border-left:3px solid var(--brand); padding-left:20px; margin-top:20px}
+    .resume .resume-item h4{font-weight:600}
+    .resume .resume-item h5{color:var(--muted)}
+    .resume .resume-item ul{margin-top:10px}
+
+    /* Buttons */
+    .btn-brand{background:var(--brand); border:none; color:white; padding:10px 16px; border-radius:8px}
+    .btn-brand:hover{background:#0284c7; color:white}
+
+    /* Tech section */
+    #technologies{padding-top:40px}
+    #technologies .section-title{margin-bottom:10px}
+
+    /* Facts icons */
+    .count-box img{opacity:.85}
+  </style>
 </head>
-
 <body>
-
   <!-- ======= Mobile nav toggle button ======= -->
   <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
 
   <!-- ======= Header ======= -->
   <header id="header">
     <div class="d-flex flex-column">
-
       <div class="profile">
-        <img src="assets/img/profile-img.jpg" alt="" class="img-fluid rounded-circle">
+        <img src="assets/img/profile-img.jpg" alt="Foto de perfil de Cleber Aksenen" class="img-fluid rounded-circle">
         <h1 class="text-light"><a href="index.html">Cleber Aksenen</a></h1>
-        <!-- https://themesbrand.com/skote/layouts/icons-boxicons.html -->
         <div class="social-links mt-3 text-center">
-          <a href="http://lattes.cnpq.br/8053662536050751" class="cvlattes"><i class="bx bxs-detail"></i></a>
-          <!-- <a href="https://orcid.org/0000-0002-5297-7505" class="orcid"><i class="bx bx-id-card"></i></a> -->
-          <a href="https://github.com/cleberaksenen/" class="github"><i class="bx bxl-github"></i></a>
-          <a href="https://www.linkedin.com/in/cleber-aksenen-bioinformatics/" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+          <a href="http://lattes.cnpq.br/8053662536050751" class="cvlattes" title="Currículo Lattes"><i class="bx bxs-detail"></i></a>
+          <a href="https://github.com/cleberaksenen/" class="github" title="GitHub"><i class="bx bxl-github"></i></a>
+          <a href="https://www.linkedin.com/in/cleber-aksenen-datascience/" class="linkedin" title="LinkedIn"><i class="bx bxl-linkedin"></i></a>
         </div>
       </div>
-
       <nav id="navbar" class="nav-menu navbar">
         <ul>
-          <li><a href="index.html#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Início</span></a></li>
-          <li><a href="index.html#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>Sobre</span></a></li>
-          <li><a href="index.html#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Formação</span></a></li>
-          <li><a href="index.html#publications" class="nav-link scrollto"><i class="bx bx-server"></i> <span>Publicações</span></a></li>
-          <li><a href="index.html#projects" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Projetos</span></a></li>
-          <li><a href="index.html#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contato</span></a></li>
+          <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Início</span></a></li>
+          <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>Sobre</span></a></li>
+          <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Experiência & Formação</span></a></li>
+          <li><a href="#publications" class="nav-link scrollto"><i class="bx bx-book"></i> <span>Publicações</span></a></li>
+          <li><a href="#projects" class="nav-link scrollto"><i class="bx bx-rocket"></i> <span>Projetos</span></a></li>
+          <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contato</span></a></li>
         </ul>
       </nav><!-- .nav-menu -->
     </div>
@@ -73,377 +105,291 @@
   <section id="hero" class="d-flex flex-column justify-content-center align-items-center">
     <div class="hero-container" data-aos="fade-in">
       <h1>Cleber Furtado Aksenen</h1>
-      <p><span class="typed" data-typed-items="Analista de dados, Cientista de dados, Bioinformata, Estatístico"></span></p>
+      <p><span class="typed" data-typed-items="Analista de Dados, Cientista de Dados, Business Intelligence, IA aplicada à Saúde"></span></p>
+      <div class="mt-3">
+        <a class="btn btn-brand" href="#contact"><i class="bi bi-send"></i> Fale comigo</a>
+      </div>
     </div>
   </section><!-- End Hero -->
 
   <main id="main">
-
     <!-- ======= About Section ======= -->
     <section id="about" class="about">
       <div class="container">
-
         <div class="section-title">
-          <h2>Sobre</h2><br>
+          <h2>Sobre</h2>
         </div>
-
         <div class="row">
           <div class="col-lg-4" data-aos="fade-right">
-            <img src="assets/img/profile-img.png" class="img-fluid" alt="">
+            <img src="assets/img/profile-img.png" class="img-fluid" alt="Retrato de Cleber Aksenen">
           </div>
           <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-            <h3>Análise e ciência de dados &amp; Bioinformática &amp; Estatística &amp; Qualidade e inovação.</h3>
+            <h3>Análise e Ciência de Dados • BI • Estatística • Inovação</h3>
             <br>
-            <img src="assets/icons/programer.png" class="img-fluid" alt="Seu Alt Text" style="max-width: 50px; float: left; margin-right: 20px;">
-            <h4>Profissional dedicado à análise e ciência de dados, com experiência em projetos voltados para a área médica e monitoramento de patógenos emergentes. Meu foco está em transformar dados complexos em informações acionáveis, contribuindo para a inovação e melhoria contínua de processos.</h4> 
-            <h4>Dentre as principais ferramentas que utilizo, incluo: 
-              <strong>Excel, PowerBi, Python, R, SQL, Docker, Singularity e AWS</strong>.</h4>
+            <img src="assets/icons/programer.png" class="img-fluid" alt="Ícone programador" style="max-width: 44px; float: left; margin-right: 16px;">
+            <h4>
+              Profissional atuante na interface entre ciência de dados e saúde, com foco em <strong>projetos educacionais</strong> e
+              <strong>inovação aplicada com IA</strong> no contexto médico-hospitalar. Transformo dados complexos em
+              inteligência acionável para apoiar decisões estratégicas e a melhoria contínua de processos.
+            </h4>
+            <h4>Ferramentas principais: <strong>Excel, Power BI, Python, R, SQL, Docker, Singularity e AWS</strong>.</h4>
             <br>
-            <img src="assets/icons/bioinfo.png" class="img-fluid" alt="Seu Alt Text" style="max-width: 50px; float: left; margin-right: 20px;">
-            <h5>Mais de 3 anos de experiência trabalhando com triagem de amostras, gestão de dados, emissão de relatórios e construção de dashboards para centros de pesquisa de referência, como o Hemocentro do Ceará, a Unadig e a Fiocruz.</h5><br>
-            <img src="assets/icons/python.png" class="img-fluid" alt="Seu Alt Text" style="max-width: 50px; float: left; margin-right: 20px;">
-            <h5>Vivência prática em engenharia de grandes volumes de dados, análises estatísticas e modelagem computacional para organização e visualização de informações. Especializado no desenvolvimento e aplicação de modelos de aprendizado de máquina para análises multivariadas, com foco na aplicação prática em contextos de dados complexos.</h5><br>
-        <!-- <img src="assets/icons/virus.png" class="img-fluid" alt="Seu Alt Text" style="max-width: 50px; float: left; margin-right: 20px;"> -->
-			  <!-- <h5>Nowadays, I'm working with pathogenis data analysis and diagnosis of emerging and re-emerging viruses, developing complex supervised and unsupervised machine learning models, but open to new possibilities.</h5> -->
-        <br>
-            </div>
+            <img src="assets/icons/python.png" class="img-fluid" alt="Ícone Python" style="max-width: 44px; float: left; margin-right: 16px;">
+            <h5>
+              Experiência em engenharia e modelagem de grandes volumes de dados, análises estatísticas e aprendizado de máquina
+              (supervisionado e não supervisionado), com ênfase em visualização, storytelling e governança de dados.
+            </h5>
           </div>
         </div>
       </div>
     </section><!-- End About Section -->
 
     <!-- ======= Facts Section ======= -->
-    <!-- https://themesbrand.com/skote/layouts/icons-boxicons.html -->
-		<section id="facts" class="facts">
+    <section id="facts" class="facts">
       <div class="container">
-
         <div class="row no-gutters">
-
           <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up">
             <div class="count-box">
-              <img src="assets/icons/article.png" class="img-fluid" alt="Seu Alt Text" style="max-width: 50px; float: left; margin-right: 20px;">
+              <img src="assets/icons/article.png" class="img-fluid" alt="Artigos" style="max-width: 50px; float: left; margin-right: 20px;">
               <span data-purecounter-start="0" data-purecounter-end="4" data-purecounter-duration="1" class="purecounter"></span>
               <p>Participação em artigos publicados</p>
             </div>
           </div>
-
           <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up">
             <div class="count-box">
-              <img src="assets/icons/certification.png" class="img-fluid" alt="Seu Alt Text" style="max-width: 50px; float: left; margin-right: 20px;">
+              <img src="assets/icons/certification.png" class="img-fluid" alt="Congressos" style="max-width: 50px; float: left; margin-right: 20px;">
               <span data-purecounter-start="0" data-purecounter-end="11" data-purecounter-duration="1" class="purecounter"></span>
-              <p>Participação em trabalhos apresentados em congressos</p>
+              <p>Trabalhos apresentados em congressos</p>
             </div>
           </div>
-
           <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up">
             <div class="count-box">
-              <img src="assets/icons/validation.png" class="img-fluid" alt="Seu Alt Text" style="max-width: 50px; float: left; margin-right: 20px;">
+              <img src="assets/icons/validation.png" class="img-fluid" alt="Menções" style="max-width: 50px; float: left; margin-right: 20px;">
               <span data-purecounter-start="0" data-purecounter-end="2" data-purecounter-duration="1" class="purecounter"></span>
               <p>Menções honrosas</p>
             </div>
           </div>
-
           <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up">
             <div class="count-box">
-              <img src="assets/icons/github.png" class="img-fluid" alt="Seu Alt Text" style="max-width: 50px; float: left; margin-right: 20px;">
+              <img src="assets/icons/github.png" class="img-fluid" alt="GitHub" style="max-width: 50px; float: left; margin-right: 20px;">
               <span data-purecounter-start="0" data-purecounter-end="209" data-purecounter-duration="1" class="purecounter"></span>
-              <p>Contribuições em projetos no GitHub</p>
+              <p>Contribuições no GitHub</p>
             </div>
           </div>
-
-          <!-- <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up">
-            <div class="count-box">
-              <img src="assets/icons/sc2.png" class="img-fluid" alt="Seu Alt Text" style="max-width: 50px; float: left; margin-right: 20px;">
-              <span data-purecounter-start="0" data-purecounter-end="13037" data-purecounter-duration="5" class="purecounter"></span>
-              <p>SARS-CoV-2 genomes in GISAID EpiCoV</p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up">
-            <div class="count-box">
-              <img src="assets/icons/flu.png" class="img-fluid" alt="Seu Alt Text" style="max-width: 50px; float: left; margin-right: 20px;">
-              <span data-purecounter-start="0" data-purecounter-end="40" data-purecounter-duration="2" class="purecounter"></span>
-              <p>Influenza genomes in GISAID EpiFlu</p>
-            </div>
-          </div> -->
-
         </div>
-
       </div>
     </section><!-- End Facts Section -->
 
     <!-- ======= Skills Section ======= -->
     <section id="skills" class="skills section-bg">
       <div class="container">
-
         <div class="section-title">
-          <h2>Principais habilidades</h2><br>
+          <h2>Principais habilidades</h2>
         </div>
-
         <div class="row skills-content">
-
-          <!-- <div class="col-lg-12" data-aos="fade-up"> -->
-
-            <div class="progress">
-              <span class="skill">ANÁLISE DE DADOS</span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">CIÊNCIA DE DADOS</span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">DESENVOLVIMENTO DE DASHBOARDS</span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">CONSTRUÇÃO E ORGANIZAÇÃO DE BANCOS DE DADOS</span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">MACHINE LEARNING</span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-          
-            <div class="progress">
-              <span class="skill">BUSINESS INTELLIGENCE</span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">DESIGN THINKING</span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-           <!-- </div> -->
-          </div>
+          <div class="progress"><span class="skill">ANÁLISE DE DADOS</span><div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div></div></div>
+          <div class="progress"><span class="skill">CIÊNCIA DE DADOS</span><div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div></div></div>
+          <div class="progress"><span class="skill">BUSINESS INTELLIGENCE</span><div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div></div></div>
+          <div class="progress"><span class="skill">DESENVOLVIMENTO DE DASHBOARDS</span><div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div></div></div>
+          <div class="progress"><span class="skill">CONSTRUÇÃO & GOVERNANÇA DE DADOS</span><div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div></div></div>
+          <div class="progress"><span class="skill">MACHINE LEARNING</span><div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div></div></div>
+          <div class="progress"><span class="skill">DESIGN THINKING</span><div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div></div></div>
         </div>
-
       </div>
     </section><!-- End Skills Section -->
 
+    <!-- ======= Technologies Section ======= -->
     <section id="technologies" class="skills section-bg">
       <div class="container">
-
         <div class="section-title">
-          <h2>Principais ferramentas e tecnologias</h2><br>
+          <h2>Ferramentas & Tecnologias</h2>
         </div>
-        <div style="display: inline_block"><br/>
-          <img align="center" alt="Excel" src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" width="200" height="50" style="margin-bottom: 10px;">
-          <img align="center" alt="Word" src="https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white" width="200" height="50" style="margin-bottom: 10px;">
-          <img align="center" alt="PowerPoint" src="https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white" width="200" height="50" style="margin-bottom: 10px;">
-          <img align="center" alt="Notepad" src="https://img.shields.io/badge/Notepad++-90E59A.svg?style=for-the-badge&logo=notepad%2B%2B&logoColor=black" width="200" height="50" style="margin-bottom: 10px;">
-          <img align="center" alt="trello" src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" width="200" height="50" style="margin-bottom: 10px;">
-          <img align="center" alt="prezi" src="https://img.shields.io/badge/Prezi-3181FF?style=for-the-badge&logo=prezi&logoColor=white" width="200" height="50" style="margin-bottom: 10px;">
-          <img align="center" alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" width="200" height="50" style="margin-bottom: 10px;">
-          <img align="center" alt="PowerBI" src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=white" width="200" height="50" style="margin-bottom: 10px;">
-          <img align="center" alt="Python" src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" width="200" height="50" style="margin-bottom: 10px;">
-          <img align="center" alt="R" src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" width="200" height="50" style="margin-bottom: 10px;">
-          <img align="center" alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" width="200" height="50" style="margin-bottom: 10px;">
-          <img align="center" alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" width="200" height="50" style="margin-bottom: 10px;">
-          <img align="center" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" width="200" height="50" style="margin-bottom: 10px;">
-          <img align="center" alt="AWS" src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" width="200" height="50" style="margin-bottom: 10px;">
-          <img align="center" alt="tensorflow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" width="200" height="50" style="margin-bottom: 10px;">
-          <img align="center" alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" width="200" height="50" style="margin-bottom: 10px;">
-          <img align="center" alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" width="200" height="50" style="margin-bottom: 10px;">
-          <img align="center" alt="Flask" src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" width="200" height="50" style="margin-bottom: 10px;">
-          <img align="center" alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" width="200" height="50" style="margin-bottom: 10px;">
-          
+        <div class="badge-grid text-center">
+          <img alt="Excel" src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white">
+          <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+          <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white">
+          <img alt="Oracle" src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white">
+          <img alt="Power BI" src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=white">
+          <img alt="Python" src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white">
+          <img alt="R" src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white">   
+          <img alt="Data Lake" src="https://img.shields.io/badge/Data%20Lake-0A66C2?style=for-the-badge&logo=databricks&logoColor=white">
+          <img alt="Databricks" src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white">
+          <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
+          <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+          <img alt="AWS" src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white">
+          <img alt="Microsoft Azure" src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white">
+          <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white">         
+          <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white">
+          <img alt="Flask" src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white">
 
-
-        <div class="row skills-content">
+        </div>
+      </div>
+    </section><!-- End Technologies Section -->
 
     <!-- ======= Resume Section ======= -->
     <section id="resume" class="resume">
       <div class="container">
-
         <div class="section-title">
-          <h2>Formação</h2>
+          <h2>Experiência & Formação</h2>
         </div>
-
         <div class="row">
           <div class="col-lg-6" data-aos="fade-up">
+            <h3 class="resume-title">Experiência profissional</h3>
+
+            <!-- Nova experiência: Hapvida -->
+            <div class="resume-item">
+              <h4>Analista de Dados / BI / Cientista de Dados — Hapvida Saúde</h4>
+              <h5>Atual</h5>
+              <p><em>Fortaleza, Ceará, Brasil</em></p>
+              <ul>
+                <li>Atuação estratégica no desenvolvimento e implementação de soluções avançadas de análise de dados e inteligência de negócios, suportando a transformação digital de processos educacionais, clínicos e operacionais.</li>
+                <li>Condução de projetos de <strong>inovação educacional baseada em dados</strong>, com criação de indicadores, painéis analíticos e modelos de acompanhamento de desempenho para programas de treinamento médico e corporativo.</li>
+                <li>Desenvolvimento de pipelines analíticos e modelos estatísticos aplicados ao <strong>monitoramento de performance assistencial</strong>, detecção de anomalias e otimização de fluxos operacionais.</li>
+                <li>Implementação de soluções com <strong>IA generativa, NLP e modelos multimodais</strong> para extração automatizada de informações e melhoria de processos internos.</li>
+                <li>Estruturação, higienização e governança de grandes volumes de dados estruturados e não estruturados, integrando múltiplas áreas clínicas e administrativas.</li>
+                <li>Criação de dashboards de alta performance em <strong>Power BI</strong>, com ênfase em visualizações preditivas, storytelling e usabilidade para gestores.</li>
+                <li>Colaboração com equipes multidisciplinares (educação, TI, equipes médicas e qualidade) garantindo soluções escaláveis, éticas e alinhadas à operação.</li>
+                <li>Participação na ideação e <strong>deploy</strong> de projetos de inovação aplicada, conectando design thinking, ciência de dados e engenharia de IA ao contexto hospitalar.</li>
+              </ul>
+            </div>
+
+            <div class="resume-item">
+              <h4>Analista de dados e bioinformata</h4>
+              <h5>2022 - Atual</h5>
+              <p><em>Rede Genômica Fiocruz, Ceará, Brasil</em></p>
+            </div>
+            <div class="resume-item">
+              <h4>Estagiário em Análise de dados — diagnóstico da COVID-19</h4>
+              <h5>2021 - 2022</h5>
+              <p><em>Centro de Hematologia e Hemoterapia, Ceará, Brasil</em></p>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
             <h3 class="resume-title">Educação</h3>
             <div class="resume-item">
               <h4>Mestrado em Farmacologia</h4>
               <h5>2022 - 2024</h5>
-              <p><em>Universidade Federal do Ceará, Brazil</em></p>
+              <p><em>Universidade Federal do Ceará, Brasil</em></p>
             </div>
             <div class="resume-item">
               <h4>Bacharelado em Ciência da Computação</h4>
-              <h5>2022 - Atualmente (formato remoto)</h5>
-              <p><em>Descomplica Faculdade Digital, Brazil</em></p>
+              <h5>2022 - Atual (formato remoto)</h5>
+              <p><em>Descomplica Faculdade Digital, Brasil</em></p>
             </div>
             <div class="resume-item">
               <h4>Bacharelado em Biotecnologia</h4>
               <h5>2017 - 2022</h5>
-              <p><em>Universidade Federal do Ceará, Brazil</em></p>
-            </div>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Experiência profissional</h3>
-            <div class="resume-item">
-              <h4>Analista de dados e bioinformata</h4>
-              <h5>2022 - atualmente</h5>
-              <p><em>Rede Genômica Fiocruz, Ceará, Brazil</em></p>
-            </div>
-            <div class="resume-item">
-              <h4>Estagiário no setor de diagnóstico da COVID-19</h4>
-              <h5>2021 - 2022</h5>
-              <p><em>Centro de Hematologia e Hemoterapia, Ceara, Brazil</em></p>
-            </div>
-            <!-- <div class="resume-item">
-              <h4>Scientific research</h4>
-              <h5>2019 - 2021</h5>
-              <p><em>Medicinal Chemistry Laboratory, NPDM,  Ceara, Brazil</em></p>
-              <h5>2018 - 2019</h5>
-              <p><em>Advanced Functional Materials Laboratory,  Ceara, Brazil</em></p>
-            </div> -->
-            </div>
-              </ul>
+              <p><em>Universidade Federal do Ceará, Brasil</em></p>
             </div>
           </div>
         </div>
-
       </div>
     </section><!-- End Resume Section -->
 
     <!-- ======= Publications Section ======= -->
     <section id="publications" class="publications section-bg">
       <div class="container">
-
         <div class="section-title">
-          <h2>Publicações</h2><br>
+          <h2>Publicações</h2>
+          <br>
           <h3>2024</h3>
-          <h6>
-            DA SILVA, ALEXANDRE FREITAS; NETO, ANTONIO MARINHO DA SILVA; 
-            <strong>AKSENEN, CLEBER FURTADO</strong>; JERONIMO, PEDRO MIGUEL CARNEIRO; 
-            DEZORDI, FILIPE ZIMMER; ALMEIDA, SUZANA PORTO; COSTA, HUDSON MARQUES PAULA; 
-            SALVATO, RICHARD STEINER; CAMPOS, TULIO DE LIMA; WALLAU, GABRIEL DA LUZ.
-            <i>
-              <span style="color: rgb(13, 55, 139);">ViralFlow v1.0—a computational workflow for streamlining viral genomic surveillance</span>
-            </i>. NAR Genomics and Bioinformatics, 2024. Link: 
-            <a href="https://doi.org/10.1093/nargab/lqae056">
-              <button>Saiba mais</button>
-            </a>
-          </h6>
-	    <strong>AKSENEN, CLEBER FURTADO</strong>; FERREIRA, DEBORA MARIA ALMEIDA;
-             JERONIMO, PEDRO MIGUEL CARNEIRO; COSTA, THAIS DE OLIVERIA; DE SOUZA, TUCIANE CAVALCANTE;
-	     LINO, BRUNA MARIA NEPOMUCENO; DE FARIAS, ALLYSSON ALLAN; MIYAJIMA, FABIO
-            <i>
-              <span style="color: rgb(13, 55, 139);">Enhancing SARS-CoV-2 Lineage Surveillance through the Integration of a 
-		      Simple and Direct qPCR-Based Protocol Adaptation with Established Machine Learning Algorithms</span>
-            </i>. ACS Publications, 2024. Link: 
-            <a href="https://pubs.acs.org/doi/10.1021/acs.analchem.4c04492">
-              <button>Saiba mais</button>
-            </a>
-
-	  <h3>2023</h3>
-          <h6>JERONIMO, PEDRO MIGUEL CARNEIRO ; <strong>AKSENEN, CLEBER FURTADO</strong> ; DUARTE, IGOR OLIVEIRA ; NETO, ROBERTO DIAS LINS ; MIYAJIMA, FABIO 
-          <i>
-            <span style="color: rgb(13, 55, 139);">Evolutionary deletions within the SARS-CoV-2 genome as signature trends for virus fitness and adaptation</span>
-          </i> Journal of Virology, 2023. Link:
-            <a href="http://dx.doi.org/10.1128/jvi.01404-23">
-              <button>Saiba mais</button>
-            </a>
-<!-- 
-          <h6>ARANTES, IGHOR ; GOMES, MARCELO ; ITO, KIMIHITO ; SARAFIM, SHARBILLA ; MIYAJIMA, FABIO ; KHOURI, TIAGO GRAF ; SIQUEIRA, MARILDA MENDONÇA ; RESENDE, PAOLA CRISTINA ; NAVECA, FELIPE GOMES ; BELO, GONZALO ;  <strong> COVID-19 FIOCRUZ GENOMIC SURVEILLANCE NETWORK</strong> <i>Spatiotemporal dynamics and epidemiological impact of SARS-CoV-2 XBB lineages dissemination in Brazil in 2023.</i>.MedRxiv - Preprint, 2023. Link: 
-            <a href="https://doi.org/10.1101/2023.10.30.23297466">
-              <button>Click here</button>
-            </a> -->
-
-          <h3>2022</h3>
-          <h6>DEZORDI, FILIPE ZIMMER ; NETO, ANTONIO MARINHO DA SILVA ; CAMPOS, TÚLIO DE LIMA ; JERONIMO, PEDRO MIGUEL CARNEIRO; <strong>AKSENEN, CLEBER FURTADO</strong>; ALMEIDA, SUZANA PORTO ; WALLAU, GABRIEL LUZ <i>ViralFlow: A Versatile Automated Workflow for SARS-CoV-2 Genome Assembly, Lineage Assignment, Mutations and Intrahost Variant Detection.</i>. Viruses-Basel, v. 14, p. 217, 2022. Link: 
-            <a href="http://dx.doi.org/10.3390/v14020217">
-              <button>Saiba mais</button>
-            </a>
-
-          <h6>ARANTES, I. NAVECA, F. G. GRAF, T. COVID-19 Fiocruz Genomic Surveillance Network MIYAJIMA, F. FAORO, H. WALLAU, G. L. DELATORRE, E. APPOLINARIO, L. R. PEREIRA, E. C. VENAS, T. M. M. ROCHA, A. S. LOPES, R. S. SIQUEIRA, M. M. BELLO, G. RESENDE, P. C. ARAUJO, C. L. <strong>AKSENEN, C. F.</strong>, F. B. S. DUARTE, I. O. BEZERRA, J. M. SOUSA JUNIOR, J. C., JERONIMO, P. M. C.,  PORTO, S. A. COSTA, T. O. , et al. <i>Emergence and Spread of the SARS-CoV-2 Variant of Concern Delta across Different Brazilian Regions.</i>. MICROBIOLOGY SPECTRUM, p. 01, 2022. doi: 
-            <a href="https://doi.org/10.1128/spectrum.02641-21">
-              <button>Saiba mais</button>
-            </a>
-
-    <section id="publications" class="publications section-bg">
-      <div class="container">
-      
-        <div class="section-title">
-        <h2>Menções honrosas</h2><br>
-        <h3>2022</h3>
-        <h6> COSTA, T. O. ; SOUSA JUNIOR, J. C. N. ; ARAUJO, C. L. A. ; <strong> AKSENEN, C. F. </strong> ; JERONIMO, P. M. C. ; BEZERRA, J. M. M. ; DELERINO, A. L. ; RODRIGUES, M. M. S. ; MIYAJIMA, V. P. ; CARVALHO, L. E. M. ; MIYAJIMA, F. <i>Ensaios de Inferência como um ferramenta para o fortalecimento da vigilância epidemiológica de SARS-CoV-2.</i>. 57º Congresso da Sociedade Brasileira de Medicina Tropical (MEDTROP 2022) - Belém, PA</h6>
-        <h3>2021</h3>
-        <h6> <strong>AKSENEN, C. F.</strong>; ARAUJO, C. L. A. ; JERONIMO, P. M. C. ; ALMEIDA, SUZANA PORTO ; DELERINO, A. L. ; LOPES, F. E. M. ; DIAS, F. B. S. ; MIYAJIMA, F. <i>Vigilância Genômica de SARS-CoV-2: transferência metodológica e implementação de soluções analíticas mais eficientes no estudo de variantes.</i>. Primeira Mostra Científica da Unadig-CE - Eusébio, CE</h6>
+        </div>
+        <h6>
+          DA SILVA, ALEXANDRE FREITAS; NETO, ANTONIO MARINHO DA SILVA;
+          <strong>AKSENEN, CLEBER FURTADO</strong>; JERONIMO, PEDRO MIGUEL CARNEIRO;
+          DEZORDI, FILIPE ZIMMER; ALMEIDA, SUZANA PORTO; COSTA, HUDSON MARQUES PAULA;
+          SALVATO, RICHARD STEINER; CAMPOS, TULIO DE LIMA; WALLAU, GABRIEL DA LUZ.
+          <i><span style="color: rgb(13, 55, 139);">ViralFlow v1.0—a computational workflow for streamlining viral genomic surveillance</span></i>.
+          NAR Genomics and Bioinformatics, 2024. Link:
+          <a href="https://doi.org/10.1093/nargab/lqae056"><button>Saiba mais</button></a>
+        </h6>
+        <h6>
+          <strong>AKSENEN, CLEBER FURTADO</strong>; FERREIRA, DEBORA MARIA ALMEIDA;
+          JERONIMO, PEDRO MIGUEL CARNEIRO; COSTA, THAIS DE OLIVERIA; DE SOUZA, TUCIANE CAVALCANTE;
+          LINO, BRUNA MARIA NEPOMUCENO; DE FARIAS, ALLYSSON ALLAN; MIYAJIMA, FABIO
+          <i><span style="color: rgb(13, 55, 139);">Enhancing SARS-CoV-2 Lineage Surveillance through the Integration of a
+          Simple and Direct qPCR-Based Protocol Adaptation with Established Machine Learning Algorithms</span></i>.
+          ACS Publications, 2024. Link:
+          <a href="https://pubs.acs.org/doi/10.1021/acs.analchem.4c04492"><button>Saiba mais</button></a>
+        </h6>
+        <div class="section-title"><h3>2023</h3></div>
+        <h6>
+          JERONIMO, PEDRO MIGUEL CARNEIRO; <strong>AKSENEN, CLEBER FURTADO</strong> ; DUARTE, IGOR OLIVEIRA ; NETO, ROBERTO DIAS LINS ; MIYAJIMA, FABIO.
+          <i><span style="color: rgb(13, 55, 139);">Evolutionary deletions within the SARS-CoV-2 genome as signature trends for virus fitness and adaptation</span></i>.
+          Journal of Virology, 2023. Link: <a href="http://dx.doi.org/10.1128/jvi.01404-23"><button>Saiba mais</button></a>
+        </h6>
+        <div class="section-title"><h3>2022</h3></div>
+        <h6>
+          DEZORDI, FILIPE ZIMMER ; NETO, ANTONIO MARINHO DA SILVA ; CAMPOS, TÚLIO DE LIMA ; JERONIMO, PEDRO MIGUEL CARNEIRO; <strong>AKSENEN, CLEBER FURTADO</strong>; ALMEIDA, SUZANA PORTO ; WALLAU, GABRIEL LUZ.
+          <i>ViralFlow: A Versatile Automated Workflow for SARS-CoV-2 Genome Assembly, Lineage Assignment, Mutations and Intrahost Variant Detection.</i>
+          Viruses-Basel, v. 14, p. 217, 2022. Link:
+          <a href="http://dx.doi.org/10.3390/v14020217"><button>Saiba mais</button></a>
+        </h6>
+        <h6>
+          ARANTES, I.; NAVECA, F. G.; GRAF, T.; COVID-19 Fiocruz Genomic Surveillance Network; MIYAJIMA, F.; FAORO, H.; WALLAU, G. L.; DELATORRE, E.; APPOLINARIO, L. R.; PEREIRA, E. C.; VENAS, T. M. M.; ROCHA, A. S.; LOPES, R. S.; SIQUEIRA, M. M.; BELLO, G.; RESENDE, P. C.; ARAUJO, C. L.; <strong>AKSENEN, C. F.</strong>; DUARTE, I. O.; BEZERRA, J. M.; SOUSA JUNIOR, J. C.; JERONIMO, P. M. C.; PORTO, S. A.; COSTA, T. O., et al.
+          <i>Emergence and Spread of the SARS-CoV-2 Variant of Concern Delta across Different Brazilian Regions.</i>
+          MICROBIOLOGY SPECTRUM, 2022. doi:
+          <a href="https://doi.org/10.1128/spectrum.02641-21"><button>Saiba mais</button></a>
+        </h6>
+      </div>
+    </section><!-- End Publications Section -->
 
     <!-- ======= Projects Section ======= -->
     <section id="projects" class="publications section-bg">
       <div class="container">
-        <h2>Projetos de análise de dados desenvolvidos</h2><br>
-        <h3>ViralFlow - análise e montagem de genomas</h3>
+        <div class="section-title">
+          <h2>Projetos de análise de dados desenvolvidos</h2><br>
+        </div>
+        <h3>ViralFlow — análise e montagem de genomas</h3>
         <a href="https://viralflow.github.io/" target="_blank">
-          <img class="zoom" align="center" alt="Excel" src="assets/img/viralflow_img.png" width="600" height="200" style="margin-bottom: 10px;">
+          <img class="zoom" alt="ViralFlow" src="assets/img/viralflow_img.png" width="600" height="200" style="margin-bottom: 10px;">
         </a>
-        <h3>Pegasus - automação de gráficos e estatística</h3>
+        <h3>Pegasus — automação de gráficos e estatística</h3>
         <a href="https://pegasus-pdrmglc.streamlit.app/" target="_blank">
-          <img class="zoom" align="center" alt="Excel" src="assets/img/pegasus_img.png" width="600" height="300" style="margin-bottom: 10px;">
+          <img class="zoom" alt="Pegasus" src="assets/img/pegasus_img.png" width="600" height="300" style="margin-bottom: 10px;">
         </a>
         <h3>Site-dashboard para laboratório de pesquisa</h3>
         <a href="https://github.com/cleberaksenen/dashboard-lab" target="_blank">
-          <img class="zoom" align="center" alt="Excel" src="assets/img/site-dash_img.png" width="600" height="300" style="margin-bottom: 10px;">
+          <img class="zoom" alt="Site Dashboard" src="assets/img/site-dash_img.png" width="600" height="300" style="margin-bottom: 10px;">
         </a>
-    </section>
-
+      </div>
+    </section><!-- End Projects Section -->
 
     <!-- ======= Contact Section ======= -->
     <section id="contact" class="contact">
       <div class="container">
-
         <div class="section-title">
-          <h2>Contato</h2><br>
-          <!-- <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p> -->
+          <h2>Contato</h2>
         </div>
-
         <div class="row" data-aos="fade-in">
-
           <div class="col-lg-5 d-flex align-items-stretch">
             <div class="info">
               <div class="address">
                 <i class="bi bi-geo-alt"></i>
                 <h4>Localização:</h4>
-                <p>R. São José, W/N - Precabura, Eusébio - CE, 61773-270</p>
+                <p>Fortaleza - CE, Brasil</p>
               </div>
-
               <div class="email">
                 <i class="bi bi-envelope"></i>
                 <h4>E-mail:</h4>
-                <p>cleber.aksenen@gmail.com</p>
+                <p><a href="mailto:cleber.aksenen@gmail.com">cleber.aksenen@gmail.com</a></p>
               </div>
-
               <div class="phone">
                 <i class="bi bi-phone"></i>
                 <h4>Telefone:</h4>
-                <p>+55 (85)99689-9456</p>
+                <p>+55 (85) 99689-9456</p>
               </div>
-
-              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3980.8811496561766!2d-38.44441982502563!3d-3.835678496138122!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7c746293673b0df%3A0x644950a91810757!2zRnVuZGHDp8OjbyBPc3dhbGRvIENydXogLSBDZWFyw6E!5e0!3m2!1spt-BR!2sbr!4v1695414398073!5m2!1spt-BR!2sbr" frameborder="0" style="border:0; width: 100%; height: 290px;" allowfullscreen></iframe>
+              <iframe 
+                src="https://www.google.com/maps?q=Fortaleza+CE&output=embed"
+                width="600" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy">
+              </iframe>
             </div>
           </div>
-
           <div class="col-lg-7 mt-5 mt-lg-0 d-flex align-items-stretch">
             <form action="https://pdrmglc.github.io/forms/contact.php" method="post" role="form" class="php-email-form">
               <div class="row">
@@ -452,29 +398,27 @@
                   <input type="text" name="name" class="form-control" id="name" required>
                 </div>
                 <div class="form-group col-md-6">
-                  <label for="name">Seu e-mail</label>
+                  <label for="email">Seu e-mail</label>
                   <input type="email" class="form-control" name="email" id="email" required>
                 </div>
               </div>
               <div class="form-group">
-                <label for="name">Assunto</label>
+                <label for="subject">Assunto</label>
                 <input type="text" class="form-control" name="subject" id="subject" required>
               </div>
               <div class="form-group">
-                <label for="name">Mensagem</label>
-                <textarea class="form-control" name="message" rows="10" required></textarea>
+                <label for="message">Mensagem</label>
+                <textarea class="form-control" name="message" id="message" rows="10" required></textarea>
               </div>
               <div class="my-3">
                 <div class="loading">Carregando</div>
                 <div class="error-message"></div>
-                <div class="sent-message">Sua mensagem foi enviada. Obrigado</div>
+                <div class="sent-message">Sua mensagem foi enviada. Obrigado!</div>
               </div>
-              <div class="text-center"><button type="submit">Enviar mensagem</button></div>
+              <div class="text-center"><button class="btn btn-brand" type="submit">Enviar mensagem</button></div>
             </form>
           </div>
-
-        </div> -->
-
+        </div>
       </div>
     </section><!-- End Contact Section -->
 
@@ -484,22 +428,16 @@
   <footer id="footer">
     <div class="container">
       <div class="copyright">
-        &copy; Copyright <strong><span>iPortfolio</span></strong>
+        <strong><span>iPortfolio</span></strong>
       </div>
       <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/ -->
         Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
       </div>
-      <div class="credits">
-		Modifiead by: cleberaksenen
-      </div>
+      <div class="credits">Modificado por: cleberaksenen</div>
     </div>
-  </footer><!-- End  Footer -->
+  </footer><!-- End Footer -->
 
-  <a href="index.html#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#hero" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
@@ -514,7 +452,5 @@
 
   <!-- Template Main JS File -->
   <script src="assets/js/main.js"></script>
-
 </body>
-
 </html>
